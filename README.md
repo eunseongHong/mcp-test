@@ -58,7 +58,22 @@ mcp-test/
 
 이 프로젝트는 GitHub Pages를 통해 배포됩니다.
 
-배포된 사이트: https://eunseongHong.github.io/mcp-test/
+### GitHub Pages 활성화 방법
+
+1. GitHub 저장소로 이동: https://github.com/eunseongHong/mcp-test
+2. **Settings** 탭 클릭
+3. 왼쪽 사이드바에서 **Pages** 선택
+4. **Source** 섹션에서:
+   - **Deploy from a branch** 선택
+   - Branch: `main` 선택
+   - Folder: `/ (root)` 선택
+   - **Save** 클릭
+
+또는 GitHub Actions를 사용하려면:
+- **Source**에서 **GitHub Actions** 선택
+
+배포가 완료되면 (몇 분 소요) 다음 URL에서 사이트를 확인할 수 있습니다:
+- https://eunseongHong.github.io/mcp-test/
 
 ## 라이선스
 
